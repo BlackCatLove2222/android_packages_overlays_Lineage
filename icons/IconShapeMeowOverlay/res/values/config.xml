@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+** Copyright 2019, The Android Open Source Project
+**
+** Licensed under the Apache License, Version 2.0 (the "License");
+** you may not use this file except in compliance with the License.
+** You may obtain a copy of the License at
+**
+**     http://www.apache.org/licenses/LICENSE-2.0
+**
+** Unless required by applicable law or agreed to in writing, software
+** distributed under the License is distributed on an "AS IS" BASIS,
+** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+** See the License for the specific language governing permissions and
+** limitations under the License.
+*/
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Specifies the path that is used by AdaptiveIconDrawable class to crop launcher icons.
+         Cat-head mask ("Meow"), originally drafted for nekoOS from the Evolution X shape. -->
+    <string name="config_icon_mask" translatable="false">"M50,98 C31,98 14,85 10,64 C8,52 10,40 16,29 C13,21 13,11 17,3 C18,1 20,1 22,3 C27,8 32,13 36,18 C41,15 45,14 50,14 C55,14 59,15 64,18 C68,13 73,8 78,3 C80,1 82,1 83,3 C87,11 87,21 84,29 C90,40 92,52 90,64 C86,85 69,98 50,98 Z"</string>
+    <!-- Flag indicating whether round icons should be parsed from the application manifest. -->
+    <bool name="config_useRoundIcon">false</bool>
+</resources>
